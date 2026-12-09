@@ -1,0 +1,12 @@
+{
+  "id": "ImbuedAllCards",
+  "name": "全类型注能 (Imbued All Cards)",
+  "author": "mskkjxjs",
+  "description": "解除“注能”附魔仅限技能牌的限制，使其可以附魔在所有战斗牌类型（攻击牌、技能牌、能力牌）上。",
+  "version": "1.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
