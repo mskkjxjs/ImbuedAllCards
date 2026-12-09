@@ -10,10 +10,7 @@
 - **技能牌（Skill）**
 - **能力牌（Power）**
 
-### 改动说明
-
-- 扩展 `Imbued` 附魔的可附魔卡牌类型至攻击牌、技能牌与能力牌；仍遵循原版规则，排除状态牌、诅咒牌、任务牌及不能打出的牌。
-- 同步调整遗物 **「放电异虾（Electric Shrymp）」** 的简体中文、繁体中文与英文描述，使其与实际效果保持一致。
+仍遵循原版规则，排除状态牌、诅咒牌、任务牌及不能打出的牌。
 
 ---
 
@@ -27,7 +24,4 @@ In the base game, the **Imbued** enchantment (which automatically plays the ench
 - **Skill**
 - **Power**
 
-### Changes
-
-- Extends the `Imbued` enchantment to allow Attack, Skill, and Power cards, while preserving vanilla exclusions for Status, Curse, Quest, and Unplayable cards.
-- Updates the Simplified Chinese, Traditional Chinese, and English descriptions of the **Electric Shrymp** relic to match the updated behavior.
+Vanilla exclusions for Status, Curse, Quest, and Unplayable cards are preserved.
